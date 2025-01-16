@@ -3,5 +3,8 @@
 * Each data product has an access policy that determines how users request access, the terms of use for the data, and who should approve access to the data.
 * Data products streamline governance for data assets as well
 
+![image](https://github.com/user-attachments/assets/2b03b965-5a31-4bd8-94a7-d8d4c5b9948b)
+
+
 
 
