@@ -11,3 +11,18 @@
    (e.g. storage vs compute)
    
    RACI - Data Product Manager, Data Solution Architect, Data Engineer, UI/UX designer
+
+3. **Development**
+
+   Build to specifications. Ensure Data products meet FAIR standards
+
+    RACI - Data Product Manager, Data Scientists/ML Engineer,  Data Engineer, UI/UX developer
+
+4. **Deployment**
+
+   RACI - Data Product Manager, Data/AI/ML Ops
+
+5. **Monitoring**
+
+6. **Change Management**
+
