@@ -16,4 +16,4 @@
 
 ![image](https://github.com/user-attachments/assets/6a83762a-16d2-4464-b6d5-0df1d95feb4d)
 
-a pure data product aims to make one or more data assets relevant, accurate, reusable, and composable.
+
