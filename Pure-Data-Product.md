@@ -1,0 +1,1 @@
+* a pure data product aims to make one or more data assets **relevant**, **accurate**, **reusable**, and **composable**.
