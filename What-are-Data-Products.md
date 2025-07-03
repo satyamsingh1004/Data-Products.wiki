@@ -1,4 +1,4 @@
-
+ 
 
 ![image](https://github.com/user-attachments/assets/4b962dda-3d12-402e-be05-08edbd2fcd3e)
 
@@ -6,6 +6,8 @@
 * Analytical applications focus on data problems, whereas Pure Data products focus on data problems.
 
 ![image](https://github.com/user-attachments/assets/8595fbdc-04b5-4f45-b6bc-06b462e1806e)
+
+* Developing pure data products without real use cases following the MTS approach to production is a waste of resources. The correct approach is to prioritize the development of pure data products based on the needs of the use cases that will be implemented.
 
 
 
