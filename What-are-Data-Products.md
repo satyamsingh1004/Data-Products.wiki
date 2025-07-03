@@ -13,3 +13,5 @@
 
 
 *  data products—extends beyond data to include AI models and applications. the product can be the data itself, but the focus lies in its use.
+
+![image](https://github.com/user-attachments/assets/6a83762a-16d2-4464-b6d5-0df1d95feb4d)
