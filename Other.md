@@ -1,0 +1,1 @@
+* The lack of modularity, not the lack of decentralization, as is often believed, is the main characteristic of a monolithic platform. 
