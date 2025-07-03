@@ -3,6 +3,7 @@
 ![image](https://github.com/user-attachments/assets/4b962dda-3d12-402e-be05-08edbd2fcd3e)
 
 * Pure data products aim to expose data to support multiple use cases, both of analytical and transactional nature. 
+* Analytical applications focus on data problems, whereas Pure Data products focus on data problems.
 
 
 
