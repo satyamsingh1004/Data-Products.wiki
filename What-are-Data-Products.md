@@ -9,5 +9,7 @@
 
 * Developing pure data products without real use cases following the MTS approach to production is a waste of resources. The correct approach is to prioritize the development of pure data products based on the needs of the use cases that will be implemented. It is the use case that determines which pure data products to develop or extend.
 
+* The goal of a pure data product is to make a data asset ready to be used in an unbounded set of use cases. 
+
 
 *  data products—extends beyond data to include AI models and applications. the product can be the data itself, but the focus lies in its use.
