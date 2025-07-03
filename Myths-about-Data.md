@@ -13,3 +13,6 @@ Myth - Managing data is primarily a technical problem.
 
 ![image](https://github.com/user-attachments/assets/4fdb3517-1523-4e57-8052-b9193dd9fc64) 
 
+![image](https://github.com/user-attachments/assets/67afae5f-93cc-4095-9cb9-101c6754d664)
+
+
