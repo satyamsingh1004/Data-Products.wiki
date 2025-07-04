@@ -15,3 +15,11 @@
   * Accessible: Data can be programmatically accessed through stable and documented interfaces
   * Reliable: The data product exposes data according to the declared service-level agreements (SLAs)
   * Secure: Data is available for reuse in compliance with security policies and regulatory constraints applicable to the organization (e.g., GDPR)
+
+* A data asset exposed by a pure data product is composable if it is the following:
+  * Technically interoperable: The pure data product exposes data in compliance with standard communication protocols defined at 
+    the global governance level
+  * Syntactically interoperable: The pure data product exposes data and metadata in compliance with formats defined at the global governance level
+  * Semantically interoperable: The pure data product links the exposed data with terms from the enterprise business glossary or concepts from 
+    the enterprise ontology
+  * Reasonably stable: The public interface of the pure data product (data contracts) remains relatively stable over time
