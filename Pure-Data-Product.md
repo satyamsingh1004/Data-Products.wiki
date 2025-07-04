@@ -32,3 +32,7 @@
   * A pure data product exposes data and functionalities through interfaces that allow external consumers to abstract from the 
     internal implementation logic.
 
+  
+![image](https://github.com/user-attachments/assets/243eff57-3454-418d-bb31-d7dbbe868e4e)
+
+
