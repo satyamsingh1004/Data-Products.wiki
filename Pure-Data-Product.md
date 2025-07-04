@@ -23,3 +23,7 @@
   * Semantically interoperable: The pure data product links the exposed data with terms from the enterprise business glossary or concepts from 
     the enterprise ontology
   * Reasonably stable: The public interface of the pure data product (data contracts) remains relatively stable over time
+
+
+![image](https://github.com/user-attachments/assets/d8123a04-9069-4835-ab71-6c2ebe27f22b)
+
