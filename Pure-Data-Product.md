@@ -1,4 +1,5 @@
 * a pure data product aims to make one or more data assets **relevant**, **accurate**, **reusable**, and **composable**.
+* The goal of a pure data product is to expose one or more data assets to potential consumers, promoting reuse and composability.
 
 ![image](https://github.com/user-attachments/assets/dd87df91-14d6-41cc-82b9-0e8c85d49b0d)
 
